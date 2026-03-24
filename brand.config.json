@@ -1,0 +1,173 @@
+{
+  "site": {
+    "name": "Brand Portal",
+    "description": "Official brand assets — logos, colors, typography, and more.",
+    "version": "1.0.0",
+    "lastUpdated": "2026-03-24"
+  },
+  "categories": [
+    {
+      "slug": "logos",
+      "label": "Logos",
+      "description": "Primary logomarks and variants for all use cases."
+    },
+    {
+      "slug": "colors",
+      "label": "Colors",
+      "description": "Official brand color palette with hex, RGB, CMYK, and Pantone values."
+    },
+    {
+      "slug": "typography",
+      "label": "Typography",
+      "description": "Brand typefaces and usage guidelines."
+    },
+    {
+      "slug": "images",
+      "label": "Images",
+      "description": "Photography, illustrations, and campaign imagery."
+    },
+    {
+      "slug": "icons",
+      "label": "Icons",
+      "description": "UI and marketing icon set."
+    }
+  ],
+  "assets": [
+    {
+      "id": "logo-primary",
+      "name": "Primary Logo",
+      "category": "logos",
+      "description": "Full-color primary logo for use on light backgrounds. Minimum display size: 120px wide.",
+      "tags": ["primary", "full-color", "horizontal"],
+      "files": [
+        { "format": "SVG", "path": "/content/logos/logo-primary.svg" },
+        { "format": "PNG", "path": "/content/logos/logo-primary.png" }
+      ],
+      "previewFile": "/content/logos/logo-primary.svg",
+      "usage": "Use on white or light backgrounds only. Never distort or recolor."
+    },
+    {
+      "id": "logo-dark",
+      "name": "Logo — Dark Variant",
+      "category": "logos",
+      "description": "White/reversed logo for use on dark or colored backgrounds.",
+      "tags": ["dark", "reversed", "white"],
+      "files": [
+        { "format": "SVG", "path": "/content/logos/logo-dark.svg" }
+      ],
+      "previewFile": "/content/logos/logo-dark.svg",
+      "usage": "Use on dark or brand-colored backgrounds only."
+    },
+    {
+      "id": "logo-icon",
+      "name": "Logo Icon / Favicon",
+      "category": "logos",
+      "description": "Standalone logomark for use as a favicon, app icon, or social avatar.",
+      "tags": ["icon", "square", "favicon"],
+      "files": [
+        { "format": "SVG", "path": "/content/logos/logo-icon.svg" },
+        { "format": "PNG", "path": "/content/logos/logo-icon.png" }
+      ],
+      "previewFile": "/content/logos/logo-icon.svg",
+      "usage": "Minimum size: 32×32px. Do not use with a tagline."
+    },
+    {
+      "id": "color-primary-blue",
+      "name": "Primary Blue",
+      "category": "colors",
+      "description": "Primary brand color. Use for CTAs, headings, and key UI elements.",
+      "tags": ["primary", "blue", "cta"],
+      "files": [],
+      "previewFile": null,
+      "color": {
+        "hex": "#1D4ED8",
+        "rgb": "29, 78, 216",
+        "cmyk": "87, 64, 0, 15",
+        "pantone": "Reflex Blue C"
+      },
+      "usage": "Ensure a minimum 4.5:1 contrast ratio with text placed on this color."
+    },
+    {
+      "id": "color-accent-sky",
+      "name": "Accent Sky",
+      "category": "colors",
+      "description": "Secondary accent for highlights, backgrounds, and supporting UI.",
+      "tags": ["secondary", "light", "accent"],
+      "files": [],
+      "previewFile": null,
+      "color": {
+        "hex": "#38BDF8",
+        "rgb": "56, 189, 248",
+        "cmyk": "77, 24, 0, 3",
+        "pantone": "2985 C"
+      },
+      "usage": "Use sparingly as an accent. Never use as a primary CTA color."
+    },
+    {
+      "id": "color-neutral-dark",
+      "name": "Neutral Dark",
+      "category": "colors",
+      "description": "Primary text color for body copy and headings.",
+      "tags": ["neutral", "text", "dark"],
+      "files": [],
+      "previewFile": null,
+      "color": {
+        "hex": "#111827",
+        "rgb": "17, 24, 39",
+        "cmyk": "57, 38, 0, 85"
+      },
+      "usage": "Default text color. Use on white or very light backgrounds."
+    },
+    {
+      "id": "color-neutral-light",
+      "name": "Neutral Light",
+      "category": "colors",
+      "description": "Background tint and subtle borders.",
+      "tags": ["neutral", "background", "light"],
+      "files": [],
+      "previewFile": null,
+      "color": {
+        "hex": "#F9FAFB",
+        "rgb": "249, 250, 251",
+        "cmyk": "1, 1, 0, 2"
+      },
+      "usage": "Use as page background or card background. Never for text."
+    },
+    {
+      "id": "font-primary",
+      "name": "Primary Typeface",
+      "category": "typography",
+      "description": "Inter — used for all headings, body copy, and UI text across digital products.",
+      "tags": ["sans-serif", "headings", "body", "digital"],
+      "files": [
+        { "format": "WOFF2", "path": "/content/typography/inter-variable.woff2" }
+      ],
+      "previewFile": null,
+      "usage": "Use Inter for all digital communication. Minimum body size: 16px. Minimum heading size: 24px."
+    },
+    {
+      "id": "icon-arrow",
+      "name": "Arrow Icon",
+      "category": "icons",
+      "description": "General-purpose directional arrow for CTAs and navigation.",
+      "tags": ["arrow", "direction", "cta"],
+      "files": [
+        { "format": "SVG", "path": "/content/icons/icon-arrow.svg" }
+      ],
+      "previewFile": "/content/icons/icon-arrow.svg",
+      "usage": "Use at 24×24px default. Scale uniformly only."
+    },
+    {
+      "id": "icon-check",
+      "name": "Checkmark Icon",
+      "category": "icons",
+      "description": "Success and confirmation checkmark for forms, lists, and UI states.",
+      "tags": ["check", "success", "confirmation"],
+      "files": [
+        { "format": "SVG", "path": "/content/icons/icon-check.svg" }
+      ],
+      "previewFile": "/content/icons/icon-check.svg",
+      "usage": "Use at 20×20px for inline UI, 24×24px standalone. Always pair with text label."
+    }
+  ]
+}

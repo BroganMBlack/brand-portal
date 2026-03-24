@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 60" fill="none">
+  <rect width="48" height="48" x="6" y="6" rx="10" fill="white" fill-opacity="0.15"/>
+  <path d="M18 30 L30 18 L42 30 L36 30 L36 42 L24 42 L24 30 Z" fill="white"/>
+  <text x="66" y="26" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="white">Brand</text>
+  <text x="66" y="46" font-family="system-ui, sans-serif" font-size="14" font-weight="400" fill="rgba(255,255,255,0.7)">Portal</text>
+</svg>

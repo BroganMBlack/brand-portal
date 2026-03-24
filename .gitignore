@@ -39,3 +39,14 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Large binary assets — track via Git LFS or external storage if needed
+content/**/*.woff2
+content/**/*.woff
+content/**/*.ttf
+content/**/*.otf
+content/**/*.pdf
+content/**/*.jpg
+content/**/*.jpeg
+content/**/*.png
+content/**/*.webp
