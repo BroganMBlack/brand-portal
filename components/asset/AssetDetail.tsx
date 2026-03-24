@@ -14,7 +14,7 @@ export default function AssetDetail({ asset }: AssetDetailProps) {
       <div className="mb-6">
         <Link
           href="/"
-          className="text-sm text-blue-600 hover:underline"
+          className="text-sm text-brand hover:underline"
         >
           ← Back to all assets
         </Link>
@@ -30,7 +30,7 @@ export default function AssetDetail({ asset }: AssetDetailProps) {
             <div className="mb-2">
               <Badge>{asset.category}</Badge>
             </div>
-            <h1 className="text-2xl font-bold text-gray-900">{asset.name}</h1>
+            <h1 className="text-2xl font-light text-gray-900">{asset.name}</h1>
             <p className="mt-2 text-gray-600">{asset.description}</p>
           </div>
 

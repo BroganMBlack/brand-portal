@@ -2,11 +2,7 @@ import { readFileSync } from "fs";
 import path from "path";
 import type { BrandConfig } from "./types";
 
-let cached: BrandConfig | null = null;
-
 export function getBrandConfig(): BrandConfig {
-  if (cached) return cached;
-
   const filePath = path.join(process.cwd(), "brand.config.json");
   const raw = readFileSync(filePath, "utf-8");
 
@@ -27,6 +23,5 @@ export function getBrandConfig(): BrandConfig {
     throw new Error('brand.config.json must have a "categories" array.');
   }
 
-  cached = config;
   return config;
 }

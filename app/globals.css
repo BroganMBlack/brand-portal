@@ -1,5 +1,22 @@
 @import "tailwindcss";
 
 @theme inline {
-  --font-sans: var(--font-geist);
+  --font-sans: var(--font-montserrat);
+
+  /* ── Brand colours ─────────────────────────────────────── */
+  /* Primary: teal */
+  --color-brand:      #1EB6C8;
+  --color-brand-dark: #189FAE;
+  --color-brand-mid:  #7DD4DC;
+  --color-brand-tint: #E4F6F9;
+
+  /* Accent: amber/gold */
+  --color-accent:      #FFAF00;
+  --color-accent-dark: #CC8C00;
+  --color-accent-tint: #FFF6D9;
+
+  /* Secondary: pink */
+  --color-secondary:      #F83F78;
+  --color-secondary-dark: #D92B63;
+  --color-secondary-tint: #FEE8EF;
 }

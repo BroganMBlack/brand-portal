@@ -7,7 +7,7 @@ export default function Badge({ children, variant = "default" }: BadgeProps) {
   const styles =
     variant === "outline"
       ? "border border-gray-300 text-gray-600"
-      : "bg-blue-100 text-blue-700";
+      : "bg-brand-tint text-brand-dark";
 
   return (
     <span

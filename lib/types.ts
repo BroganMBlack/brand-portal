@@ -27,16 +27,25 @@ export interface Asset {
   id: string;
   name: string;
   category: string;
+  section?: string;
   description: string;
   tags: string[];
   files: AssetFile[];
   previewFile: string | null;
   color?: ColorValue;
   usage?: string;
+  featured?: boolean;
+}
+
+export interface SalesCollateralSection {
+  slug: string;
+  label: string;
+  description: string;
 }
 
 export interface BrandConfig {
   site: SiteConfig;
   categories: Category[];
+  salesCollateralSections: SalesCollateralSection[];
   assets: Asset[];
 }

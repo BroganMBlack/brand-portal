@@ -30,6 +30,28 @@
       "slug": "icons",
       "label": "Icons",
       "description": "UI and marketing icon set."
+    },
+    {
+      "slug": "sales-collateral",
+      "label": "Sales Collateral",
+      "description": "Presentation templates and sales materials for client-facing work."
+    }
+  ],
+  "salesCollateralSections": [
+    {
+      "slug": "pitch-decks",
+      "label": "Pitch Decks",
+      "description": "Master pitch deck templates for new business proposals."
+    },
+    {
+      "slug": "document-templates",
+      "label": "Document Templates",
+      "description": "Branded document templates for everyday client-facing work."
+    },
+    {
+      "slug": "case-studies",
+      "label": "Case Studies",
+      "description": "Templates for showcasing client success stories."
     }
   ],
   "assets": [
@@ -37,6 +59,7 @@
       "id": "logo-primary",
       "name": "Primary Logo",
       "category": "logos",
+      "featured": true,
       "description": "Full-color primary logo for use on light backgrounds. Minimum display size: 120px wide.",
       "tags": ["primary", "full-color", "horizontal"],
       "files": [
@@ -72,9 +95,23 @@
       "usage": "Minimum size: 32×32px. Do not use with a tagline."
     },
     {
+      "id": "logo-softwire",
+      "name": "Softwire Logo",
+      "category": "logos",
+      "featured": true,
+      "description": "Blue Softwire logo at 1200×600px.",
+      "tags": ["primary", "blue", "horizontal"],
+      "files": [
+        { "format": "PNG", "path": "/content/logos/1200x600_blue_logo.png" }
+      ],
+      "previewFile": "/content/logos/1200x600_blue_logo.png",
+      "usage": "Primary logo for all brand applications"
+    },
+    {
       "id": "color-primary-blue",
       "name": "Primary Blue",
       "category": "colors",
+      "featured": true,
       "description": "Primary brand color. Use for CTAs, headings, and key UI elements.",
       "tags": ["primary", "blue", "cta"],
       "files": [],
@@ -137,18 +174,20 @@
       "id": "font-primary",
       "name": "Primary Typeface",
       "category": "typography",
-      "description": "Inter — used for all headings, body copy, and UI text across digital products.",
+      "featured": true,
+      "description": "Montserrat — used for all headings, body copy, and UI text across digital products. Light (300) for main headings, Regular (400) for body, Bold (700) for sub-headings.",
       "tags": ["sans-serif", "headings", "body", "digital"],
       "files": [
-        { "format": "WOFF2", "path": "/content/typography/inter-variable.woff2" }
+        { "format": "WOFF2", "path": "/content/typography/montserrat-variable.woff2" }
       ],
       "previewFile": null,
-      "usage": "Use Inter for all digital communication. Minimum body size: 16px. Minimum heading size: 24px."
+      "usage": "Main headings: Light (300). Body copy: Regular (400). Sub-headings: Bold (700) or Regular (400) depending on emphasis. Minimum body size: 16px."
     },
     {
       "id": "icon-arrow",
       "name": "Arrow Icon",
       "category": "icons",
+      "featured": true,
       "description": "General-purpose directional arrow for CTAs and navigation.",
       "tags": ["arrow", "direction", "cta"],
       "files": [
@@ -168,6 +207,45 @@
       ],
       "previewFile": "/content/icons/icon-check.svg",
       "usage": "Use at 20×20px for inline UI, 24×24px standalone. Always pair with text label."
+    },
+    {
+      "id": "sales-case-study",
+      "name": "Case Study Template",
+      "category": "sales-collateral",
+      "section": "case-studies",
+      "description": "Branded PowerPoint template for writing up client case studies.",
+      "tags": ["case study", "template", "powerpoint", "sales"],
+      "files": [
+        { "format": "PPTX", "path": "/content/sales-collateral/case-study-template.pptx" }
+      ],
+      "previewFile": "/content/sales-collateral/case-study-template-preview.png",
+      "usage": "Complete all placeholder sections. Do not alter slide dimensions or brand colours."
+    },
+    {
+      "id": "sales-cv",
+      "name": "CV Template",
+      "category": "sales-collateral",
+      "section": "document-templates",
+      "description": "Softwire-branded CV template for presenting team members to clients.",
+      "tags": ["cv", "template", "people", "sales"],
+      "files": [
+        { "format": "PPTX", "path": "/content/sales-collateral/cv-template.pptx" }
+      ],
+      "previewFile": null,
+      "usage": "Replace placeholder text and photo. Keep font sizes and layout consistent."
+    },
+    {
+      "id": "sales-pitch-deck",
+      "name": "Pitch Deck Templates",
+      "category": "sales-collateral",
+      "section": "pitch-decks",
+      "description": "Master pitch deck template with standard Softwire slides for new business proposals.",
+      "tags": ["pitch deck", "template", "powerpoint", "proposal", "sales"],
+      "files": [
+        { "format": "PPTX", "path": "/content/sales-collateral/pitch-deck-template.pptx" }
+      ],
+      "previewFile": null,
+      "usage": "Select only the slides relevant to your pitch. Always use the latest version."
     }
   ]
 }

@@ -25,7 +25,7 @@ export default function CategoryFilter({ categories }: CategoryFilterProps) {
             href={href}
             className={`rounded-full px-4 py-1.5 text-sm font-medium transition-colors ${
               isActive
-                ? "bg-blue-600 text-white"
+                ? "bg-brand text-white"
                 : "bg-gray-100 text-gray-700 hover:bg-gray-200"
             }`}
           >

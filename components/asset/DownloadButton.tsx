@@ -12,7 +12,7 @@ export default function DownloadButton({ files }: DownloadButtonProps) {
       <a
         href={files[0].path}
         download
-        className="inline-flex items-center gap-2 rounded-lg bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-blue-700"
+        className="inline-flex items-center gap-2 rounded-lg bg-brand px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-brand-dark"
       >
         Download {files[0].format}
       </a>
@@ -28,7 +28,7 @@ export default function DownloadButton({ files }: DownloadButtonProps) {
             key={file.format}
             href={file.path}
             download
-            className="rounded-lg border border-blue-600 px-4 py-2 text-sm font-semibold text-blue-600 transition-colors hover:bg-blue-50"
+            className="rounded-lg border border-brand px-4 py-2 text-sm font-semibold text-brand transition-colors hover:bg-brand-tint"
           >
             {file.format}
           </a>
