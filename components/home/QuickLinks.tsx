@@ -49,8 +49,7 @@ const links = [
 
 export default function QuickLinks() {
   return (
-    <section className="mb-12">
-      <h2 className="mb-5 text-lg font-bold text-gray-900">Quick Links</h2>
+    <section>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
         {links.map((link) => (
           <Link

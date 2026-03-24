@@ -11,15 +11,21 @@ interface HeaderProps {
 
 export default function Header({ siteName, categories, salesSections }: HeaderProps) {
   return (
-    <header className="border-b border-gray-200 bg-white">
-      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 sm:px-6 lg:px-8">
+    <header className="border-b border-gray-100 bg-white">
+      <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-5 sm:px-6 lg:px-8">
         <Link
           href="/"
-          className="text-xl font-bold text-gray-900 hover:text-brand transition-colors"
+          className="text-sm font-bold uppercase tracking-[0.15em] text-gray-900 transition-colors hover:text-brand"
         >
           {siteName}
         </Link>
-        <nav className="flex items-center gap-6 text-sm font-medium text-gray-600">
+        <nav className="flex items-center gap-7 text-sm font-medium text-gray-500">
+          <Link href="/" className="hover:text-brand transition-colors">
+            Home
+          </Link>
+          <Link href="/guidelines" className="hover:text-brand transition-colors">
+            Guidelines
+          </Link>
           <SalesCollateralDropdown sections={salesSections} />
           <AssetsDropdown categories={categories} />
         </nav>

@@ -30,9 +30,9 @@ export default function RootLayout({
   const salesSections = getSalesCollateralSections();
   return (
     <html lang="en" className={montserrat.variable}>
-      <body className="min-h-screen bg-gray-50 antialiased">
+      <body className="min-h-screen bg-white antialiased">
         <Header siteName={site.name} categories={categories} salesSections={salesSections} />
-        <main className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+        <main className="mx-auto max-w-7xl px-4 py-0 sm:px-6 lg:px-8">
           {children}
         </main>
         <Footer version={site.version} lastUpdated={site.lastUpdated} />
